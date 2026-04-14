@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Nomes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Nomes</h1>
+
+        <input type="text" id="nomeInput" placeholder="Digite um nome">
+
+        <div class="botoes">
+            <button onclick="verificarNome()">Verificar Nome</button>
+            <button onclick="adicionarNome()">Adicionar Nome</button>
+            <button onclick="removerUltimo()">Excluir Último</button>
+            <button onclick="mostrarQuantidade()">Mostrar Quantidade</button>
+            <button onclick="limparLista()">Limpar Lista</button>
+        </div>
+
+        <p id="mensagem"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
